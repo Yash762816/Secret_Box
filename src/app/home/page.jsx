@@ -267,22 +267,13 @@ const page = () => {
                     <div className="flex flex-col md:flex-row justify-center items-center space-y-8 md:space-y-0 md:space-x-12">
                         {[
                             {
-                                name: "Aadi Jain",
-                                role: "Full Stack Developer",
-                                description: "Passionate about creating secure and user-friendly applications.",
-                                avatar: "/aadi.jpg",
-                                git: "https://github.com/AadiJainTikamgarh",
-                                link: "https://www.linkedin.com/in/aadi-jain-42a765319/",
-                                mail: "AadiJainTikamgarh@gmail.com"
-                            },
-                            {
-                                name: "Saumya Khushlani",
+                                name: "Yash Kumar Gupta",
                                 role: "Full Stack Developer",
                                 description: "Turning ideas into functional, beautiful, and high-performance web applications.",
-                                avatar: "/saumya.jpg",
-                                git: "https://github.com/Saumyakhushlani",
-                                link: "https://www.linkedin.com/in/saumya-khushlani-333955312/",
-                                mail: "saumyakhushlani9@gmail.com"
+                                avatar: "/Yash.jpeg",
+                                git: "https://github.com/Yash762816",
+                                link: "https://www.linkedin.com/in/yash-kumar-gupta-715a54344/",
+                                mail: "yashkumarg022@gmail.com"
                             }
                         ].map((dev, index) => (
                             <motion.div

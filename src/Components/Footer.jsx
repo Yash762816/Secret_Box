@@ -18,11 +18,7 @@ export default function Footer() {
               </div>
               <div className="flex items-center gap-3">
                 <Mail className="w-5 h-5 text-purple-200 flex-shrink-0" />
-                <p className="text-purple-100">saumyakhushlani9@gmail.com</p>
-              </div>
-              <div className="flex items-center gap-3">
-                <Mail className="w-5 h-5 text-purple-200 flex-shrink-0" />
-                <p className="text-purple-100">AadiJainTikamgarh@gmail.com</p>
+                <p className="text-purple-100">yashkumarg022@gmail.com</p>
               </div>
             </div>
           </div>
@@ -34,14 +30,9 @@ export default function Footer() {
           <div>
             <h3 className="text-white text-xl font-semibold mb-6">COLLABORATORS</h3>
             <div className="space-y-4">
-              
               <div className="flex items-center gap-3">
                 <User className="w-5 h-5 text-purple-200 flex-shrink-0" />
-                <p className="text-purple-100">Aadi Jain</p>
-              </div>
-              <div className="flex items-center gap-3">
-                <User className="w-5 h-5 text-purple-200 flex-shrink-0" />
-                <p className="text-purple-100">Saumya Khushlani</p>
+                <p className="text-purple-100">Yash Kumar Gupta</p>
               </div>
             </div>
           </div>
