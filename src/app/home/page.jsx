@@ -259,7 +259,7 @@ const page = () => {
             >
                 <motion.div className="max-w-4xl mx-auto text-center" variants={fadeInUp} id='team'>
                     <h3 className="text-3xl md:text-4xl font-bold mb-4 text-gray-800">
-                        Meet the Developers
+                        Meet the Developer
                     </h3>
                     <p className="text-lg text-gray-600 mb-12">
                         Built with passion by two dedicated developers committed to privacy and user experience.

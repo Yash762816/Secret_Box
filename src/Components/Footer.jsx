@@ -28,7 +28,7 @@ export default function Footer() {
 
           
           <div>
-            <h3 className="text-white text-xl font-semibold mb-6">COLLABORATORS</h3>
+            <h3 className="text-white text-xl font-semibold mb-6">COLLABORATOR</h3>
             <div className="space-y-4">
               <div className="flex items-center gap-3">
                 <User className="w-5 h-5 text-purple-200 flex-shrink-0" />
@@ -41,7 +41,7 @@ export default function Footer() {
         
         <div className="border-t border-purple-400 pt-6">
           <p className="text-center text-purple-200">
-            <span className="text-white">© 2025 Secret-Box . All Rights Reserved |</span>{' '}
+            <span className="text-white">© 2026 Secret-Box . All Rights Reserved |</span>{' '}
             <a href="#" className="text-purple-100 hover:text-white transition-colors">
               Terms of Use
             </a>{' '}
